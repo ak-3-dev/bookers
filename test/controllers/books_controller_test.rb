@@ -12,7 +12,8 @@ class BooksControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "should get edit" do
-    get books_edit_url
+    book = Book.first
+    get edit_book_path(book)
     assert_response :success
   end
 end
